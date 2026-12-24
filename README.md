@@ -2,7 +2,7 @@
 
 I'm a cloud security architect in Sydney. I help teams secure their cloud and the AI running on it, then build the controls in code with the engineers who run them. I've worked in security for 10+ years, with roots in networks and systems.
 
-The projects below are how I work in the open: cloud foundations, and AI agents whose limits are enforced by code. The claims and trading agents were built from [sdlc-template](https://github.com/euginevd/sdlc-template), my starter for working with coding agents.
+My main project is a fictional Australian financial group, built in the open. [reef-architecture](https://github.com/euginevd/reef-architecture) sets the security rules, [landing-zones](https://github.com/euginevd/landing-zones) is the cloud platform, and [aml-agents](https://github.com/euginevd/aml-agents) and [travel-claims](https://github.com/euginevd/travel-claims) are AI agents built for it, with their limits enforced by code.
 
 **Results from my employed and contract roles**
 
